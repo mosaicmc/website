@@ -89,12 +89,12 @@ export default function AnnualReportsPage() {
     return (g?.items ?? []);
   }, [activeDecade, groups]);
 
-  const goPrevDecade = () => {
+  const goNewerDecade = () => {
     if (!activeDecade) return;
     const idx = decadeOrder.indexOf(activeDecade);
     if (idx > 0) setActiveDecade(decadeOrder[idx - 1]);
   };
-  const goNextDecade = () => {
+  const goOlderDecade = () => {
     if (!activeDecade) return;
     const idx = decadeOrder.indexOf(activeDecade);
     if (idx >= 0 && idx < decadeOrder.length - 1) setActiveDecade(decadeOrder[idx + 1]);
@@ -132,19 +132,19 @@ export default function AnnualReportsPage() {
             <div className="mt-4 flex items-center justify-center gap-3" role="navigation" aria-label="Decade navigation">
               <button
                 className="inline-flex items-center rounded-full border border-border bg-card/70 dark:bg-card/30 px-4 py-2 text-sm text-foreground hover:bg-sand/50 dark:hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-ocean focus:ring-offset-2 focus:ring-offset-background"
-                onClick={goPrevDecade}
+                onClick={goNewerDecade}
                 disabled={!activeDecade || decadeOrder.indexOf(activeDecade) === 0}
                 aria-disabled={!activeDecade || decadeOrder.indexOf(activeDecade) === 0}
               >
-                Previous Decade
+                Newer Reports
               </button>
               <button
                 className="inline-flex items-center rounded-full border border-border bg-card/70 dark:bg-card/30 px-4 py-2 text-sm text-foreground hover:bg-sand/50 dark:hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-ocean focus:ring-offset-2 focus:ring-offset-background"
-                onClick={goNextDecade}
+                onClick={goOlderDecade}
                 disabled={!activeDecade || decadeOrder.indexOf(activeDecade) === decadeOrder.length - 1}
                 aria-disabled={!activeDecade || decadeOrder.indexOf(activeDecade) === decadeOrder.length - 1}
               >
-                Next Decade
+                Older Reports
               </button>
             </div>
           </div>
