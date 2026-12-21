@@ -2660,7 +2660,7 @@
     "faqs": "FAQs",
     "faqsDesc": "Answers to common questions",
     "annualReports": "Annual Reports",
-    "annualReportsDesc": "1990–2025 with interactive viewer",
+    "annualReportsDesc": "1990–2026 with interactive viewer",
     "projectReports": "Project Reports",
     "projectReportsDesc": "Download reports on Mosaic programs.",
     "brochures": "Brochures",
@@ -2708,7 +2708,7 @@
       },
       "annualReports": {
         "title": "Annual Reports",
-        "desc": "1990–2025 with interactive viewer"
+        "desc": "1990–2026 with interactive viewer"
       },
       "projectReports": {
         "title": "Project Reports",

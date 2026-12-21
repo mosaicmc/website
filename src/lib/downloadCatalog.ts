@@ -440,6 +440,12 @@ export const DOWNLOAD_CATALOG: DownloadItem[] = [
     path: "/annual-reports/Annual Report 2025.pdf",
   },
   {
+    id: "annual-report-2026",
+    label: "Annual Report 2026",
+    category: DOWNLOAD_CATEGORIES.ANNUAL_REPORT,
+    path: "/annual-reports/Annual Report 2026.pdf",
+  },
+  {
     id: "price-list-chsp-2025",
     label: "CHSP Pricelist 2025",
     category: DOWNLOAD_CATEGORIES.PRICE_LIST,
