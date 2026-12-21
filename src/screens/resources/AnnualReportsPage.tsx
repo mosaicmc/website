@@ -54,6 +54,7 @@ const reports: Report[] = [
   { year: "2023", downloadId: "annual-report-2023" },
   { year: "2024", downloadId: "annual-report-2024" },
   { year: "2025", downloadId: "annual-report-2025" },
+  { year: "2026", downloadId: "annual-report-2026" },
 ];
 
 export default function AnnualReportsPage() {
